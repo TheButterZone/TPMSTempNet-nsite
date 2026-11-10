@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <!-- Radiant Amber Heat Glow Filter -->
+    <filter id="amber-glow" x="-50%" y="-30%" width="200%" height="160%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Volcanic Obsidian Squircle Tile -->
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="#090b14" stroke="#1c2236" stroke-width="1.2" />
+
+  <!-- Multi-Temperature Deep Thermal Infrared Spectrum Bars -->
+  <!-- 1: Cyan (Cold) -->
+  <rect x="6.5" y="10" width="2.5" height="12" rx="1.25" fill="#06b6d4" opacity="0.85" />
+
+  <!-- 2: Emerald (Moderate) -->
+  <rect x="10.5" y="8" width="2.5" height="16" rx="1.25" fill="#10b981" opacity="0.95" />
+
+  <!-- 3: Molten Amber (Warm Heat Core with radiant glow) -->
+  <rect x="14.25" y="5" width="3.5" height="22" rx="1.75" fill="#f59e0b" filter="url(#amber-glow)" />
+
+  <!-- 4: Orange (Hot) -->
+  <rect x="19" y="8" width="2.5" height="16" rx="1.25" fill="#f97316" opacity="0.95" />
+
+  <!-- 5: Crimson Rose (Extreme Thermal) -->
+  <rect x="23" y="10" width="2.5" height="12" rx="1.25" fill="#ef4444" opacity="0.85" />
+</svg>
